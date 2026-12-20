@@ -1,0 +1,8 @@
+pywebview - https://pywebview.flowrl.com/
+
+minecraft_launcher_lib - https://minecraft-launcher-lib.readthedocs.io/en/stable/
+
+subprocess - https://docs.python.org/3/library/subprocess.html
+
+mcauth3 - https://pypi.org/project/mcauth3/
+

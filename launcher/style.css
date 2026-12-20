@@ -1,0 +1,14 @@
+body.light-mode {
+    --bg-color: #fff;
+    --text-color: #000000;
+    --header-bg: #a19d9d;
+    --aside-bg: #a19d9d;
+    --accent-color: #e0e0e0;
+}
+body.darkmode{
+    --bg-color: #000000;
+    --text-color: #fafafa;
+    --accent-color: #292929;
+    --header-bg: #000000;
+    --aside-bg: #000000;
+}

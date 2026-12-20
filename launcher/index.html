@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MClauncher</title>
+</head>
+<body style="margin: 0; background-color: #000000; color: white; font-family: sans-serif;">
+
+    <!-- Obere Leiste (um 100px nach rechts verschoben) -->
+    <header style="margin-left: 100px; background-color: #000000; color: white; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center;" class="pywebview-drag-region">
+        <span>MClauncher</span>
+
+
+        <button id="close-btn" style="background: transparent; color: var(--text-color); border: none; padding: 4px 8px; cursor: pointer; font-size: 16px;">✕</button>
+    </header>
+
+    <!-- Linke Seitenleiste -->
+    <aside style="position: fixed; top: 0; left: 0; height: 100vh; width: 100px; box-sizing: border-box; background-color: #000000; color: white; padding: 15px 20px; display: flex; flex-direction: column; justify-content: space-between; align-items: center;">
+        <a href="settings.html" style="background-color: #000000; color: white; text-decoration: none; padding: 5px 10px; display: inline-block;">
+            <img src="settings.jpg" alt="Home" style="width: 32px; height: 32px; object-fit: contain; display: block;">
+        </a>
+        <button id="profile-btn" style="background: transparent; color: var(--text-color); border: none; padding: 2px; cursor: pointer; display: flex; align-items: center;">
+            <img src="profileNotsignedIn.jpg" alt="Profil" style="width: 28px; height: 28px; object-fit: contain; display: block; pointer-events: none;">
+        </button>
+        <br>
+        <button style="background-color: #000000; color: white; border: none; padding: 5px 10px; cursor: pointer;">skins</button>
+    </aside>
+
+    <!-- Hauptinhalt (ebenfalls um 100px nach rechts verschoben) -->
+    <main style="margin-left: 100px; padding: 20px;">
+        <br>
+        <br>
+        <br>
+        <br>
+        <button id="run-btn" style="background-color: rgba(0, 140, 255, 0.25); color: white; border: 1px solid rgba(0, 170, 255, 0.7); box-shadow: 0 0 10px rgba(0, 140, 255, 0.3); border-radius: 6px; padding: 6px 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; backdrop-filter: blur(4px);">
+            <img src="play.jpg" alt="Run" style="width: 28px; height: 28px; object-fit: contain; display: block; pointer-events: none; image-rendering: pixelated;">
+            <span style="font-weight: bold; letter-spacing: 1px; pointer-events: none;">PLAY</span>
+        </button>
+
+
+        <!-- Hier kommt der restliche Inhalt deines Launchers hin -->
+    </main>
+
+</body>
+</html>
